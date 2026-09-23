@@ -1,0 +1,25 @@
+# A YAML configuration file for the OpenAPI Generator CLI.
+# Same as java-jersey3.yaml but without templateDir and the custom `files:` block,
+# so the stock jersey3 templates are used. The output directory is not set here;
+# the caller passes -o.
+generatorName: java
+apiNameSuffix: api
+
+
+# Additional properties to pass to the generator.
+additionalProperties:
+  groupId: mb.demos.openapi.generated.api.client
+  asyncNative: false
+  licenseName: OwnedByMaikelBruin
+  licenseUrl: https://openapi-generator.tech/
+  developerName: MaikelBruin
+  developerEmail: maikelbruin@gmail.com
+  developerOrganization: MBTestAutomation
+  developerOrganizationUrl: https://www.linkedin.com/in/maikelbruin/
+  useJakartaEe: true
+  openApiNullable: false
+  serializableModel: true
+  serializationLibrary: jackson
+  library: jersey3
+  dateLibrary: java
+  legacyDiscriminatorBehavior: true

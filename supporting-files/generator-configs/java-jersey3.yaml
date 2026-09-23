@@ -1,6 +1,9 @@
 # A YAML configuration file for the OpenAPI Generator CLI.
 generatorName: java
 apiNameSuffix: api
+# Relative to the working directory of the generator, i.e. the repo root. The
+# output directory is deliberately NOT set here; the caller passes -o.
+templateDir: ./supporting-files/generator-templates/java/jersey3
 
 
 # Additional properties to pass to the generator.
