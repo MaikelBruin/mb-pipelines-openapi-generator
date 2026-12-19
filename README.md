@@ -34,6 +34,7 @@ docker run --rm -v "$PWD:/local" -w /local openapitools/openapi-generator-cli:v7
 ```
 
 ### mock
+Generate a WireMock-based mock server from a spec with the stock `java-wiremock` generator:
 ```
 java -jar openapi-generator-cli-7.15.0.jar generate -i supporting-files/oas-input/petstore-api.yaml -g java-wiremock -o ./target/generated-mock/petstore --api-name-suffix api --invoker-package mb.demos.openapi.generated.mock.petstore.client --api-package mb.demos.openapi.generated.mock.petstore.api --model-package mb.demos.openapi.generated.mock.petstore.model --additional-properties=groupId=mb.demos.openapi.generated.mock,artifactId=petstore-mock,artifactVersion=1.0.0-SNAPSHOT,dateLibrary=java8,useJakartaEe=true,openApiNullable=false,serializableModel=true,serializationLibrary=jackson,legacyDiscriminatorBehavior=true
 ```
